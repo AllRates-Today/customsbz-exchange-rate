@@ -32,22 +32,22 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-21 by Belize Customs and Excise Department — 15 rates. Updated 2026-12-21.</summary>
+<summary>Table as text: published 2026-12-28 by Belize Customs and Excise Department — 15 rates. Updated 2026-12-28.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | BBD | BZD | weekly | 1.0088 |
-| CAD | BZD | weekly | 1.3965 |
-| CHF | BZD | weekly | 2.315 |
-| DKK | BZD | weekly | 0.289 |
-| EUR | BZD | weekly | 2.1613 |
-| GBP | BZD | weekly | 2.5772 |
+| CAD | BZD | weekly | 1.4024 |
+| CHF | BZD | weekly | 2.3273 |
+| DKK | BZD | weekly | 0.2881 |
+| EUR | BZD | weekly | 2.1531 |
+| GBP | BZD | weekly | 2.5719 |
 | GTQ | BZD | weekly | 0.2635 |
 | GYD | BZD | weekly | 0.0097 |
 | HKD | BZD | weekly | 0.2575 |
 | JPY | BZD | weekly | 0.0125 |
-| MXN | BZD | weekly | 0.1014 |
-| SEK | BZD | weekly | 0.19 |
+| MXN | BZD | weekly | 0.1006 |
+| SEK | BZD | weekly | 0.1919 |
 | TWD | BZD | weekly | 0.0599 |
 | USD | BZD | weekly | 2.0175 |
 | XCD | BZD | weekly | 0.7472 |
